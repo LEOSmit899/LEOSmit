@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LEO | Videographer &amp; Content Creator</title>
+<meta name="description" content="LEO: visual storytelling, commercial video, product photography and cinematic content. Save my contact or message me.">
+<meta name="theme-color" content="#000000">
+<!-- After deployment: replace YOUR-URL in the 3 lines below, and upload preview.jpg (1200x630) -->
+<meta property="og:url" content="https://leosmit899.github.io/LEOSmit/">
+<meta property="og:image" content="https://leosmit899.github.io/LEOSmit/preview.jpg">
+<meta name="twitter:image" content="https://leosmit899.github.io/LEOSmit/preview.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LEO | Videographer &amp; Content Creator">
+<meta property="og:description" content="Commercial video, product photography and cinematic content.">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--panel:#0d0c0a;--gold:#c9a45c;--hi:#ecd8a3;--text:#f4efe4;--mute:#aaa294;--line:#c9a45c40}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:300 16px/1.6 Jost,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:440px;margin:auto;padding:24px 20px 40px;text-align:center}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:500}
+h1{font-size:3.2rem;letter-spacing:.35em;padding-left:.35em;color:var(--hi);line-height:1.2}
+h2{font-size:1.2rem;color:var(--hi);margin-bottom:16px}
+section{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.frame{width:168px;height:168px;margin:0 auto 20px;padding:12px;--c:linear-gradient(var(--gold),var(--gold));background:var(--c) 0 0/26px 1px,var(--c) 0 0/1px 26px,var(--c) 100% 0/26px 1px,var(--c) 100% 0/1px 26px,var(--c) 0 100%/26px 1px,var(--c) 0 100%/1px 26px,var(--c) 100% 100%/26px 1px,var(--c) 100% 100%/1px 26px;background-repeat:no-repeat}
+.photo{width:100%;height:100%;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:3rem Cinzel,serif;color:var(--gold);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.role{color:var(--gold);font-weight:500;margin:4px 0 8px}
+.muted{color:var(--mute);font-size:.92rem}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:10px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:400 1rem Jost,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 20px #0008;transition:border-color .2s,transform .1s}
+.btn:hover{border-color:var(--gold)}.btn:active{transform:scale(.98)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#000;font-weight:500}
+:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+.stack{display:grid;gap:12px}
+.quick{margin-top:24px;grid-template-columns:1fr 1fr}.quick .gold{grid-column:1/-1}
+.icon{width:22px;height:22px;background:var(--gold);flex:none;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.social{justify-content:flex-start;text-align:left;padding:14px 18px}
+.social b{display:block;font-weight:500}.social small{color:var(--mute)}
+.social .icon{width:30px;height:30px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;min-height:120px;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;text-align:left;color:var(--text);text-decoration:none;background:var(--panel)}
+.tile:first-child{grid-column:1/-1;min-height:150px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.tile span{position:relative;line-height:1.3}
+canvas{width:240px;max-width:100%;height:auto;border-radius:14px;margin-bottom:16px}
+#toast{position:fixed;left:20px;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));max-width:400px;margin:auto;background:var(--hi);color:#000;padding:12px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .3s}
+#toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="frame"><div class="photo" id="photo">L</div></div>
+  <h1 data-k="name">LEO</h1>
+  <p class="role" data-k="title">Videographer &amp; Content Creator</p>
+  <p class="muted" data-k="description">Visual Storytelling | Commercial Video | Product Photography | Cinematic Content</p>
+  <p style="margin-top:14px" data-k="intro">I turn ideas, products and moments into stories worth watching.</p>
+  <nav class="stack quick" aria-label="Quick actions">
+    <button class="btn gold save">Save Contact</button>
+    <a class="btn tg"><i class="icon tgi"></i>Telegram</a>
+    <a class="btn tt"><i class="icon tti"></i>TikTok</a>
+  </nav>
+  <p style="margin-top:16px"><a href="#portfolio" style="color:var(--gold)">View portfolio</a></p>
+</header>
+
+<section aria-labelledby="s1">
+  <h2 id="s1">Follow and message</h2>
+  <div class="stack">
+    <a class="btn social tg"><i class="icon tgi"></i><span><b>Open Telegram profile</b><small id="tgu"></small></span></a>
+    <a class="btn social tt"><i class="icon tti"></i><span><b>View TikTok Profile</b><small id="ttu"></small></span></a>
+  </div>
+</section>
+
+<section aria-labelledby="s2">
+  <h2 id="s2">Contact</h2>
+  <p id="phone" style="margin-bottom:14px"></p>
+  <div class="stack">
+    <a class="btn gold" id="call">Call Now</a>
+    <button class="btn save">Save Contact</button>
+  </div>
+</section>
+
+<section id="portfolio" aria-labelledby="s3">
+  <h2 id="s3">Portfolio</h2>
+  <div class="work" id="work"></div>
+</section>
+
+<section aria-labelledby="s4">
+  <h2 id="s4">Share this card</h2>
+  <canvas id="qr" width="2048" height="2048" hidden role="img" aria-label="QR code linking to this card"></canvas>
+  <p class="muted" id="qrnote" style="margin-bottom:12px"></p>
+  <div class="stack">
+    <button class="btn gold" id="dl" hidden>Download QR (PNG)</button>
+    <button class="btn" id="share">Share link</button>
+  </div>
+</section>
+</main>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+/* ========== EDIT YOUR DETAILS HERE ========== */
+const CONFIG = {
+  name: "LEO",
+  title: "Videographer & Content Creator",
+  description: "Visual Storytelling | Commercial Video | Product Photography | Cinematic Content",
+  intro: "I turn ideas, products and moments into stories worth watching.",
+  photo: "photo.jpg",          // upload a square photo with this name
+  phone: "+959449989933",                   // e.g. "+85512345678"
+  email: "",                   // optional, goes into the contact file
+  telegramUser: "LEO449989",            // e.g. "leo_films" (no @)
+  telegramLink: "https://t.me/LEO449989",            // e.g. "https://t.me/leo_films"
+  tiktokUser: "leo449989",              // e.g. "leo.films" (no @)
+  tiktokLink: "https://www.tiktok.com/@leo449989",              // e.g. "https://www.tiktok.com/@leo.films"
+  siteUrl: "https://leosmit899.github.io/LEOSmit/",                 // your permanent https:// address
+  portfolio: [                 // image: "work/ad.jpg", video: "https://..."
+    { category: "Commercial Video",    image: "", video: "" },
+    { category: "Product Photography", image: "", video: "" },
+    { category: "Wedding & Event",     image: "", video: "" },
+    { category: "Cinematic Video",     image: "", video: "" },
+    { category: "Travel & Lifestyle",  image: "", video: "" }
+  ]
+};
+/* ============================================ */
+
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+let timer;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(timer); timer=setTimeout(()=>t.classList.remove("on"),2600); }
+
+$$("[data-k]").forEach(e => e.textContent = CONFIG[e.dataset.k]);
+
+if (CONFIG.photo) {
+  const img = new Image();
+  img.alt = "Portrait of " + CONFIG.name;
+  img.onload = () => $("#photo").replaceChildren(img);
+  img.src = CONFIG.photo;
+}
+
+const icon = n => `url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/${n}.svg)`;
+$$(".tgi").forEach(e => e.style.setProperty("--i", icon("telegram")));
+$$(".tti").forEach(e => e.style.setProperty("--i", icon("tiktok")));
+
+function link(sel, url, label){
+  $$(sel).forEach(a => {
+    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+    else { a.href = "#"; a.onclick = e => { e.preventDefault(); toast(label + " has not been added yet."); }; }
+  });
+}
+link(".tg", CONFIG.telegramLink, "Telegram");
+link(".tt", CONFIG.tiktokLink, "TikTok");
+$("#tgu").textContent = CONFIG.telegramUser ? "@" + CONFIG.telegramUser : "Username coming soon";
+$("#ttu").textContent = CONFIG.tiktokUser ? "@" + CONFIG.tiktokUser : "Username coming soon";
+
+const tel = CONFIG.phone.replace(/[^\d+]/g, "");
+$("#phone").textContent = CONFIG.phone || "Phone number coming soon";
+if (tel) $("#call").href = "tel:" + tel;
+else { $("#call").href = "#"; $("#call").onclick = e => { e.preventDefault(); toast("Phone number has not been added yet."); }; }
+
+function download(url, filename){
+  const a = document.createElement("a");
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+function publicUrl(){
+  return CONFIG.siteUrl || (location.protocol === "https:" ? location.origin + location.pathname : "");
+}
+
+$$(".save").forEach(b => b.onclick = () => {
+  if (!tel) return toast("Phone number has not been added yet.");
+  const esc = s => s.replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\n/g,"\\n");
+  const lines = ["BEGIN:VCARD", "VERSION:3.0",
+    "N:;" + esc(CONFIG.name) + ";;;",
+    "FN:" + esc(CONFIG.name),
+    "TITLE:" + esc(CONFIG.title),
+    "TEL;TYPE=CELL:" + tel,
+    CONFIG.email && "EMAIL:" + esc(CONFIG.email),
+    publicUrl() && "URL:" + publicUrl(),
+    CONFIG.telegramLink && "item1.URL:" + CONFIG.telegramLink,
+    CONFIG.telegramLink && "item1.X-ABLabel:Telegram",
+    CONFIG.tiktokLink && "item2.URL:" + CONFIG.tiktokLink,
+    CONFIG.tiktokLink && "item2.X-ABLabel:TikTok",
+    "END:VCARD"].filter(Boolean);
+  const url = URL.createObjectURL(new Blob([lines.join("\r\n") + "\r\n"], {type:"text/vcard;charset=utf-8"}));
+  download(url, CONFIG.name + ".vcf");
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+  toast("Contact downloaded. Open the file to add it.");
+});
+
+CONFIG.portfolio.forEach(p => {
+  const t = document.createElement(p.video ? "a" : "div");
+  t.className = "tile";
+  if (p.video) { t.href = p.video; t.target = "_blank"; t.rel = "noopener"; }
+  if (p.image) { const i = new Image(); i.src = p.image; i.alt = p.category; i.loading = "lazy"; t.append(i); }
+  const name = document.createElement("span"); name.textContent = p.category;
+  const note = document.createElement("span"); note.className = "muted";
+  note.textContent = p.video ? "Watch video" : p.image ? "" : "Coming soon";
+  t.append(name, note);
+  $("#work").append(t);
+});
+
+(function makeQR(){
+  const url = publicUrl();
+  if (!url) return $("#qrnote").textContent = "Your QR code appears here once the site is online at an https address.";
+  if (!window.qrcode) return $("#qrnote").textContent = "QR code could not load. Check your connection and refresh.";
+  const q = qrcode(0, "H"); q.addData(url); q.make();
+  const c = $("#qr"), x = c.getContext("2d"), n = q.getModuleCount();
+  const size = Math.floor(2048 / (n + 8)), off = Math.floor((2048 - size * n) / 2);
+  x.fillStyle = "#f3e3b5"; x.fillRect(0, 0, 2048, 2048);
+  x.fillStyle = "#000";
+  for (let r = 0; r < n; r++) for (let k = 0; k < n; k++)
+    if (q.isDark(r, k)) x.fillRect(off + k * size, off + r * size, size, size);
+  c.hidden = false; $("#dl").hidden = false;
+  $("#qrnote").textContent = url;
+  $("#dl").onclick = () => download(c.toDataURL("image/png"), CONFIG.name + "-QR.png");
+})();
+
+$("#share").onclick = async () => {
+  const url = publicUrl();
+  if (!url) return toast("Put the site online first to share it.");
+  try {
+    if (navigator.share) await navigator.share({title: document.title, url});
+    else { await navigator.clipboard.writeText(url); toast("Link copied."); }
+  } catch (e) { if (e.name !== "AbortError") toast("Could not share. Copy the address bar instead."); }
+};
+</script>
+</body>
+</html>
